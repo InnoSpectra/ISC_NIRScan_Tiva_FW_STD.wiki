@@ -12,7 +12,7 @@ The boot modes selection feature allows device to boot-up into specific mode whe
 
 <li>10s < Time < 15s (Green and blue LEDs flashing): This mode would have the Tiva get into DFU mode, the saved configs would not be changed.</li>
 
-Time > 15s (Green, blue, and yellow LEDs flashing): This mode would clear all configs in device and write factory “Column 1” and “Hadamard 1” configs into device. The “Column 1” config would be set as default config.</li>
+<li>Time > 15s (Green, blue, and yellow LEDs flashing): This mode would clear all configs in device and write factory “Column 1” and “Hadamard 1” configs into device. The “Column 1” config would be set as default config.</li>
 </ul>
 </li>
 <li>Once you release the button with selected mode, the LEDs would stay “on” that matches the selected mode. Please push the button again to take action so the LEDs would flash for 3 times then set to the selected mode.</li>
