@@ -13,4 +13,4 @@ The boot modes selection feature allows device to boot-up into specific mode whe
 
 * **Time > 15s (Green, blue, and yellow LEDs flashing)**: This mode would clear all configs in the device and write factory “Column 1” and “Hadamard 1” configs into device. The “Column 1” config would be set as default config.
 
-3. Once you release the button with selected mode, the LEDs would stay “on” that matches the selected mode in step 2. Please push the button again so the LEDs would flash for 3 times to notify you that the action has been taken.
+3. Once you release the button with selected mode, the LEDs would stay “on”, where the lighted LEDs match the selected mode in step 2. Please push the button again so the LEDs would flash for 3 times to notify you that the action has been taken.
