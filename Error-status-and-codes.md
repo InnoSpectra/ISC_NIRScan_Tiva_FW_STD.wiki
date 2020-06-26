@@ -1,22 +1,26 @@
 ## Reading Error Status
 
 ### There are multiple ways to get the error statusand codes from the device:
-1. Direct UART/USB command:
+1. UART/USB command:
 ```C
     #define NNO_CMD_READ_ERROR_STATUS           CMD_KEY(0x04, 0x04, CMD1_READ,  0x00)
 ```
-2. ISC WinForm SDK:
+2. BLE service
+
+&emsp;&emsp;&emsp;Read from `GATT General Information Service, Characteristic UUID 0x43484104-444C-5020-4E49-52204E616E6F`
+
+3. ISC WinForm SDK:
 ```C#
     Device.ReadErrorStatusAndCode();
 ```
 &emsp;&emsp;&emsp;The error status and codes are refreshed in `Device.ErrStatus`.
 
-3. iOS SDK:
+4. iOS SDK:
 ```Objective-C
     NIRScanSDK *nano = [NIRScanSDK manager];
     NSData *errData = nano.NIRScanSDKdeviceStatus[NIRScanSDKKeyErrorStatus];
 ```
-4. Android SDK:
+5. Android SDK:
 ```Java
     ISCNIRScanSDK.GetDeviceStatus();
 ```
