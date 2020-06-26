@@ -1,13 +1,16 @@
 ## Reading Error Status
 
-### There are multiple ways to get the error status from the device:
+### There are multiple ways to get the error statusand codes from the device:
 1. Direct UART/USB command:
 ```C
     #define NNO_CMD_READ_ERROR_STATUS           CMD_KEY(0x04, 0x04, CMD1_READ,  0x00)
 ```
 2. ISC WinForm SDK:
 ```C#
+    Device.ReadErrorStatusAndCode();
 ```
+&emsp;&emsp;&emsp;The error status and codes are refreshed in `Device.ErrStatus`.
+
 3. iOS SDK:
 ```Objective-C
     NIRScanSDK *nano = [NIRScanSDK manager];
