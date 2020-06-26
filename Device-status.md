@@ -29,7 +29,7 @@
 
 ***
 ## Device status constructor
-The following codes show the error status and codes constructor:
+The following codes show the device status constructor:
 ```C
 typedef enum
 {
@@ -45,7 +45,7 @@ typedef enum
 ```
 ### Device status definition
 ```C
-/************ 		Device Status Definitions ***************/
+/************ Device Status Definitions ***************/
 // TIVA status = 0 - ERROR, 1 - NORMAL
 #define NNO_STATUS_TIVA                             0x00000001
 #define NNO_STATUS_SCAN_IN_PROGRESS                 0x00000002
