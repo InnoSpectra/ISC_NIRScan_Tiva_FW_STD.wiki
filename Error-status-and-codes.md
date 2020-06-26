@@ -1,1 +1,20 @@
-111
+## Reading Error Status
+
+### There are multiple ways to get the error status from the device:
+1. Direct UART/USB command:
+```C
+    #define NNO_CMD_READ_ERROR_STATUS           CMD_KEY(0x04, 0x04, CMD1_READ,  0x00)
+```
+2. ISC WinForm SDK:
+```C#
+```
+3. iOS SDK:
+```Objective-C
+    NIRScanSDK *nano = [NIRScanSDK manager];
+    NSData *errData = nano.NIRScanSDKdeviceStatus[NIRScanSDKKeyErrorStatus];
+```
+4. Android SDK:
+```Java
+    ISCNIRScanSDK.GetDeviceStatus();
+```
+  Register `mStatusReceiver` to get the device status and error status.
