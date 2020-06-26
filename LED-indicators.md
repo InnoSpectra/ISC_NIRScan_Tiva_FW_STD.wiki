@@ -12,6 +12,7 @@ The definitions of these status LEDs are shown in the following table.
 |`Scan`|Scanning|Not in scanning||Scan Error|
 |`Batt`|Charging|Not charging / No battery||Battery Empty|
 
+
 ***Detailed error status and codes are explained in the following WiKi:
 
 [Error status and codes](https://github.com/InnoSpectra/ISC_NIRScan_Tiva_FW/wiki/Error-status-and-codes)
