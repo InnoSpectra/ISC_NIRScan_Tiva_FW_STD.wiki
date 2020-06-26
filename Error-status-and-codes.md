@@ -17,4 +17,4 @@
 ```Java
     ISCNIRScanSDK.GetDeviceStatus();
 ```
-  Register `mStatusReceiver` to get the device status and error status.
+&emsp;&emsp;&emsp;Register `mStatusReceiver` to get the device status and error status.
