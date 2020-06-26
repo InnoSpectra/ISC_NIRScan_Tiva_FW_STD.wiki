@@ -47,6 +47,7 @@ typedef enum
 ```C
 /************ Device Status Definitions ***************/
 // TIVA status = 0 - ERROR, 1 - NORMAL
+// Other status = 0 - NORMAL, 1 - ERROR
 #define NNO_STATUS_TIVA                             0x00000001
 #define NNO_STATUS_SCAN_IN_PROGRESS                 0x00000002
 #define NNO_STATUS_SD_CARD_PRESENT                  0x00000004
